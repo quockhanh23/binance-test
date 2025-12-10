@@ -36,3 +36,21 @@
     transform: rotate(360deg);
   }
 }
+
+@keyframes blinkGreen {
+  0% { background-color: #b6fcb6; }
+  100% { background-color: transparent; }
+}
+
+@keyframes blinkRed {
+  0% { background-color: #fcb6b6; }
+  100% { background-color: transparent; }
+}
+
+.blink-green {
+  animation: blinkGreen 0.5s;
+}
+
+.blink-red {
+  animation: blinkRed 0.5s;
+}

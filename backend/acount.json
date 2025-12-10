@@ -1,0 +1,51 @@
+{
+  "makerCommission": 0,
+  "takerCommission": 0,
+  "buyerCommission": 0,
+  "sellerCommission": 0,
+  "commissionRates": {
+    "maker": "0.00000000",
+    "taker": "0.00000000",
+    "buyer": "0.00000000",
+    "seller": "0.00000000"
+  },
+  "canTrade": true,
+  "canWithdraw": true,
+  "canDeposit": true,
+  "brokered": false,
+  "requireSelfTradePrevention": false,
+  "preventSor": false,
+  "updateTime": 1765260358904,
+  "accountType": "SPOT",
+  "balances": [
+    {
+      "asset": "ETH",
+      "free": "1.00000000",
+      "locked": "0.00000000"
+    },
+    {
+      "asset": "BTC",
+      "free": "1.00000000",
+      "locked": "0.00000000"
+    },
+    {
+      "asset": "LTC",
+      "free": "5.00000000",
+      "locked": "0.00000000"
+    },
+    {
+      "asset": "BNB",
+      "free": "1.00000000",
+      "locked": "0.00000000"
+    },
+    {
+      "asset": "USDT",
+      "free": "10000.00000000",
+      "locked": "0.00000000"
+    }
+  ],
+  "permissions": [
+    "SPOT"
+  ],
+  "uid": 1765260358877803800
+}
